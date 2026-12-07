@@ -1,0 +1,27 @@
+{
+  "background_color": "#ffffff",
+  "description": "A calm, editorial psychology blog exploring mental well-being, cognitive health, relationships, everyday mindfulness, and behavioral patterns.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "THE MIND FOLIO",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "MIND FOLIO",
+  "start_url": "/",
+  "theme_color": "#e92222",
+  "icons": [
+    {
+      "src": "https://00584b3a.the-mind-folio.pages.dev/favicon.ico",
+      "type": "image/x-icon",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "id": "com.rajpsycho.themindfolio"
+}
