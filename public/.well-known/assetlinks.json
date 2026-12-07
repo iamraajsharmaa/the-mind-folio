@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.rajpsycho.themindfolio",
+        "sha256_cert_fingerprints": ["52:BF:2D:4B:90:44:75:7B:D1:0A:0E:E0:22:52:F8:79:13:53:2A:C8:36:AE:C2:D0:5A:DB:E7:15:AF:A5:75:54"]
+      }
+    }]
